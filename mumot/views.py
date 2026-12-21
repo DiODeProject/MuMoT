@@ -604,7 +604,8 @@ class MuMoTmultiView(MuMoTview):
                 log_str = ""
             log_str += self._generatingCommand + "(["
             for controller in self._controllers:
-                log_str += controller._view._print_standalone_view_cmd(False) + ", "
+                log_str += self._add_constituent_fixed_params(controller._view._print_standalone_view_cmd(False),
+                                                              controller._view) + ", "
             log_str = log_str[:-2]  # throw away last ", "
             log_str += "]"
             if includeParams:
@@ -629,6 +630,22 @@ class MuMoTmultiView(MuMoTview):
                 print(log_str)
                 self._logs.append(log)
             return log_str
+
+    def _add_constituent_fixed_params(self, viewCmd: str, view) -> str:
+        """Add to a constituent view's bookmark its numeric parameters fixed on that view alone.
+
+        The multicontroller bookmark only carries the parameters fixed at the multicontroller level,
+        so numeric parameters given to a constituent view (e.g. `params` passed to `stream` or `SSA`)
+        would be lost. Non-numeric fixed values are not carried over.
+        """
+        mcNames = {str(name) for name in (self._fixedParams or {})}
+        fixedParams = [(name, value) for name, value in view._fixedParams.items()
+                       if isinstance(name, sympy.Symbol) and isinstance(value, numbers.Number)
+                       and str(name) not in mcNames]
+        if not fixedParams or not viewCmd.endswith(')'):
+            return viewCmd
+        paramsStr = ", ".join("(" + repr(latex(name)) + ", " + str(value) + ")" for name, value in fixedParams)
+        return viewCmd[:-1] + ", params = [" + paramsStr + "])"
 
     def _set_fixedParams(self, paramDict):
         self._fixedParams = paramDict
