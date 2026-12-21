@@ -19,16 +19,16 @@ Online
 
 View and interact with the user manual online: 
 
-.. image:: https://mybinder.org/badge.svg
-   :alt: Start running MuMoT user manual on mybinder.org
-   :target: https://mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/docs%2FMuMoTuserManual.ipynb
+.. image:: https://img.shields.io/badge/launch-binder-579ACA.svg?logo=jupyter
+   :alt: Start running MuMoT user manual on GESIS Binder
+   :target: https://gesis.mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/docs%2FMuMoTuserManual.ipynb
 
-Note that this uses the excellent and free `mybinder.org <https://mybinder.org/>`__ service,
-funded by the `Gordon and Betty Moore Foundation <https://www.moore.org/>`__,
+Note that this uses the excellent and free `GESIS Binder <https://gesis.mybinder.org/>`__ service,
+part of the `mybinder.org <https://mybinder.org/>`__ federation,
 which may not always be available at times of very high demand.  
 
-Also, note that the mybinder.org sessions may sometimes take several minutes to start:
-mybinder.org will `use a cached MuMoT environment <https://binderhub.readthedocs.io/en/latest/overview.html>`__ if one is available 
+Also, note that Binder sessions may sometimes take several minutes to start:
+Binder will `use a cached MuMoT environment <https://binderhub.readthedocs.io/en/latest/overview.html>`__ if one is available 
 but this may not always be the case
 (e.g. immediately after an update to the MuMoT package).
 
@@ -36,12 +36,12 @@ Demo notebooks
 --------------
 The following demo notebooks are also available online:
 
-* `Paper <https://mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/docs%2FMuMoTpaperResults.ipynb>`_: (*MuMoT authors, University of Sheffield*)
-* `Epidemics <https://mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/DemoNotebooks%2FEpidemicsDemo_SIRI.ipynb>`_: (*Renato Pagliara, Princeton University*)
-* `Agent density <https://mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/DemoNotebooks%2FAgent_density.ipynb>`_: (*Yara Khaluf, Ghent University*, and *MuMoT authors, University of Sheffield*)
-* `COVID-19 <https://mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/DemoNotebooks%2FCOVID-19.ipynb>`_: (*James A. R. Marshall, University of Sheffield*)
-* `Variance suppression <https://mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/DemoNotebooks%2FVariance_suppression.ipynb>`_: (*Andreagiovanni Reina, University of Sheffield*)
-* `Michaelis-Menten <https://mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/DemoNotebooks%2FMichaelis-Menten_Dynamics.ipynb>`_: (*Aldo Segura, University of Sheffield*)
+* `Paper <https://gesis.mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/docs%2FMuMoTpaperResults.ipynb>`_: (*MuMoT authors, University of Sheffield*)
+* `Epidemics <https://gesis.mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/DemoNotebooks%2FEpidemicsDemo_SIRI.ipynb>`_: (*Renato Pagliara, Princeton University*)
+* `Agent density <https://gesis.mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/DemoNotebooks%2FAgent_density.ipynb>`_: (*Yara Khaluf, Ghent University*, and *MuMoT authors, University of Sheffield*)
+* `COVID-19 <https://gesis.mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/DemoNotebooks%2FCOVID-19.ipynb>`_: (*James A. R. Marshall, University of Sheffield*)
+* `Variance suppression <https://gesis.mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/DemoNotebooks%2FVariance_suppression.ipynb>`_: (*Andreagiovanni Reina, University of Sheffield*)
+* `Michaelis-Menten <https://gesis.mybinder.org/v2/gh/DiODeProject/MuMoT/v1.3.0?urlpath=tree/DemoNotebooks%2FMichaelis-Menten_Dynamics.ipynb>`_: (*Aldo Segura, University of Sheffield*)
 
 On your own machine
 -------------------
