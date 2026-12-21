@@ -332,11 +332,11 @@ To create a release:
    are reassigned to a different Milestone.
    Ensure all pull requests against ``master`` relating to the pending Milestone have been merged and all CI tests pass.
 
-#. If necessary, create a pull request against ``master`` to change the version in links to mybinder.org e.g. in
+#. If necessary, create a pull request against ``master`` to change the version in links to Binder (GESIS, part of the mybinder.org federation) e.g. in
 
    .. code-block::
 
-      https://mybinder.org/v2/gh/DiODeProject/MuMoT/VERSION?urlpath=tree/docs%2FMuMoTuserManual.ipynb
+      https://gesis.mybinder.org/v2/gh/DiODeProject/MuMoT/VERSION?urlpath=tree/docs%2FMuMoTuserManual.ipynb
 
    ensure ``VERSION`` is ``master`` or
    a particular current or future tagged version, preceded by a ``v`` e.g. ``v0.9.0``.
