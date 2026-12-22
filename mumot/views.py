@@ -638,10 +638,12 @@ class MuMoTmultiView(MuMoTview):
         so numeric parameters given to a constituent view (e.g. `params` passed to `stream` or `SSA`)
         would be lost. Non-numeric fixed values are not carried over.
         """
-        mcNames = {str(name) for name in (self._fixedParams or {})}
+        mcParams = {str(name): value for name, value in (self._fixedParams or {}).items()}
+        # Skip only parameters the multicontroller fixes to the same value; a constituent value that
+        # differs is the one in effect on the view (see _set_fixedParams) and must be kept.
         fixedParams = [(name, value) for name, value in view._fixedParams.items()
                        if isinstance(name, sympy.Symbol) and isinstance(value, numbers.Number)
-                       and str(name) not in mcNames]
+                       and (str(name) not in mcParams or mcParams[str(name)] != value)]
         if not fixedParams or not viewCmd.endswith(')'):
             return viewCmd
         paramsStr = ", ".join("(" + repr(latex(name)) + ", " + str(value) + ")" for name, value in fixedParams)
